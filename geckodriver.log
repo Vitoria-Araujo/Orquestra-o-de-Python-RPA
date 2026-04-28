@@ -1,0 +1,63 @@
+1718045354512	geckodriver	INFO	Listening on 127.0.0.1:56330
+1718045357557	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "-no-remote" "-profile" "C:\\Users\\laraa\\AppData\\Local\\Temp\\rust_mozprofilemtPrDp"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+1718045357836	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1718045358415	Marionette	INFO	Listening on port 56341
+Read port: 56341
+1718045358528	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+1718045365615	Marionette	INFO	Stopped listening on port 56341
+JavaScript warning: https://www.redditstatic.com/ads/pixel.js, line 1: Script terminated by timeout at:
+updateURLListeners@https://www.redditstatic.com/ads/pixel.js:1:23331
+
+Dynamically enable window occlusion 1
+1718045628677	geckodriver	INFO	Listening on 127.0.0.1:56600
+1718045631715	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "-no-remote" "-profile" "C:\\Users\\laraa\\AppData\\Local\\Temp\\rust_mozprofileDJ6k3Q"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+1718045631949	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1718045632416	Marionette	INFO	Listening on port 56610
+Read port: 56610
+1718045632449	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+1718045650584	Marionette	INFO	Stopped listening on port 56610
+JavaScript warning: https://www.redditstatic.com/ads/pixel.js, line 1: Script terminated by timeout at:
+updateURLListeners@https://www.redditstatic.com/ads/pixel.js:1:23331
+
+Dynamically enable window occlusion 1
+1718735051036	geckodriver	INFO	Listening on 127.0.0.1:61623
+1718735054082	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "-no-remote" "-profile" "C:\\Users\\laraa\\AppData\\Local\\Temp\\rust_mozprofileJAGBc4"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+1718735054360	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1718735054947	Marionette	INFO	Listening on port 61639
+Read port: 61639
+1718735055094	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+1718735062432	Marionette	INFO	Stopped listening on port 61639
+JavaScript warning: https://www.redditstatic.com/ads/pixel.js, line 1: Script terminated by timeout at:
+updateURLListeners@https://www.redditstatic.com/ads/pixel.js:1:23331
+
+Dynamically enable window occlusion 1
+JavaScript error: , line 0: TypeError: NetworkError when attempting to fetch resource.
+JavaScript error: , line 0: TypeError: NetworkError when attempting to fetch resource.
+1777315857095	geckodriver	INFO	Listening on 127.0.0.1:57922
+1777315860190	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "-no-remote" "-profile" "C:\\Users\\vicky\\AppData\\Local\\Temp\\rust_mozprofileqU3DSi"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+1777315860796	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1777315860995	Marionette	INFO	Listening on port 57932
+Read port: 57932
+1777315861214	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript warning: https://tools.usps.com/Kus9tNRdXWrp4/eg/T_T4IyWTXVyc/zOLuzbhQDaGbX8/YmoAVGE0AQ/fl4iP/ShDJggB, line 1: unreachable code after return statement
+JavaScript warning: https://tools.usps.com/Kus9tNRdXWrp4/eg/T_T4IyWTXVyc/zOLuzbhQDaGbX8/YmoAVGE0AQ/fl4iP/ShDJggB, line 1: unreachable code after return statement
+JavaScript warning: https://tools.usps.com/Kus9tNRdXWrp4/eg/T_T4IyWTXVyc/zOLuzbhQDaGbX8/YmoAVGE0AQ/fl4iP/ShDJggB, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript warning: https://tools.usps.com/Kus9tNRdXWrp4/eg/T_T4IyWTXVyc/zOLuzbhQDaGbX8/YmoAVGE0AQ/fl4iP/ShDJggB, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript warning: https://tools.usps.com/Kus9tNRdXWrp4/eg/T_T4IyWTXVyc/zOLuzbhQDaGbX8/YmoAVGE0AQ/fl4iP/ShDJggB, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript warning: https://tools.usps.com/Kus9tNRdXWrp4/eg/T_T4IyWTXVyc/zOLuzbhQDaGbX8/YmoAVGE0AQ/fl4iP/ShDJggB, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+1777315885184	Marionette	INFO	Stopped listening on port 57932
+Dynamically enable window occlusion 1
+console.warn: TopSitesFeed: Failed to fetch data from MARS server: NetworkError when attempting to fetch resource.
+console.error: Translations: "Failed to run language detection." (new AbortError("Actor 'Translations' destroyed before query 'Translations:GetDocumentElementLang' was resolved", (void 0), 570))

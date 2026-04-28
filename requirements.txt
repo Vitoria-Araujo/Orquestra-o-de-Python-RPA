@@ -1,0 +1,5 @@
+botcity-framework-web>=0.8.0,<1.0
+botcity-maestro-sdk>=0.5.1
+
+# For webdriver download
+webdriver-manager
